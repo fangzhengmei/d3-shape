@@ -31,6 +31,7 @@ export {default as curveLinear} from "./curve/linear.js";
 export {monotoneX as curveMonotoneX, monotoneY as curveMonotoneY} from "./curve/monotone.js";
 export {default as curveNatural} from "./curve/natural.js";
 export {default as curveStep, stepAfter as curveStepAfter, stepBefore as curveStepBefore} from "./curve/step.js";
+export {bumpX as curveBumpX, bumpY as curveBumpY} from "./curve/bump.js";
 
 export {default as stack} from "./stack.js";
 export {default as stackOffsetExpand} from "./offset/expand.js";
